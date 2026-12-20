@@ -1,0 +1,127 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:wang-chen-2025-schmidt-rank-two-partial-transpose-saturation:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "28852ad1cf0b664b4e580578b8ab27b13751276c",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/28852ad1cf0b664b4e580578b8ab27b13751276c/D5/S3/Quantum/Entanglement/PartialTransposeSaturation/Classification.lean#L669"
+      },
+      "lineage": "collected:wang-chen-2025-schmidt-rank-two-partial-transpose-saturation:s1",
+      "macros": {
+        "\\C": "\\mathbb C",
+        "\\notetitle": "Saturation of the partial-transpose rank bound at Schmidt rank two: resolving Wang and Chen's open problem",
+        "\\rk": "\\operatorname{rank}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "wang-chen-2025-schmidt-rank-two-partial-transpose-saturation",
+      "scope": "in_scope",
+      "statement": "With the preceding hypotheses, $\\rk X^\\Gamma=2\\rk X$ if and only if\n\\begin{equation}\n \\bigl(v_A=2h_A\\ \\text{and}\\ v_B=2h_B\\bigr)\n \\quad\\text{or}\\quad\n \\bigl(h_A=2v_A\\ \\text{and}\\ h_B=2v_B\\bigr).\n\\end{equation}\nIn the first case $\\rk X=h_Ah_B$. In the second $\\rk X=v_Av_B$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Saturation of the partial-transpose rank bound at Schmidt rank two: resolving Wang and Chen's open problem",
+      "toolchain": null,
+      "version": 1,
+      "work": "wang-chen-2025-schmidt-rank-two-partial-transpose-saturation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:wang-chen-2025-schmidt-rank-two-partial-transpose-saturation:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "28852ad1cf0b664b4e580578b8ab27b13751276c",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/28852ad1cf0b664b4e580578b8ab27b13751276c/D5/S3/Quantum/Entanglement/PartialTransposeSaturation/Classification.lean#L669"
+      },
+      "lineage": "collected:wang-chen-2025-schmidt-rank-two-partial-transpose-saturation:s2",
+      "macros": {
+        "\\C": "\\mathbb C",
+        "\\notetitle": "Saturation of the partial-transpose rank bound at Schmidt rank two: resolving Wang and Chen's open problem",
+        "\\rk": "\\operatorname{rank}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "wang-chen-2025-schmidt-rank-two-partial-transpose-saturation",
+      "scope": "in_scope",
+      "statement": "Under the hypotheses of Theorem~\\ref{thm:main},\n\\begin{equation}\n \\rk X^\\Gamma-\\rk X\n  =\\sum_{i,j}\\epsilon_i\\eta_j\\min(r_i,s_j)\n  =\\sum_{k\\ge1}d_A(k)d_B(k).\n\\end{equation}\nIn particular the two ranks are equal if and only if the last sum is zero.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Saturation of the partial-transpose rank bound at Schmidt rank two: resolving Wang and Chen's open problem",
+      "toolchain": null,
+      "version": 1,
+      "work": "wang-chen-2025-schmidt-rank-two-partial-transpose-saturation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:wang-chen-2025-schmidt-rank-two-partial-transpose-saturation:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "28852ad1cf0b664b4e580578b8ab27b13751276c",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/28852ad1cf0b664b4e580578b8ab27b13751276c/D5/S3/Quantum/Entanglement/PartialTransposeSaturation/Classification.lean#L669"
+      },
+      "lineage": "collected:wang-chen-2025-schmidt-rank-two-partial-transpose-saturation:s3",
+      "macros": {
+        "\\C": "\\mathbb C",
+        "\\notetitle": "Saturation of the partial-transpose rank bound at Schmidt rank two: resolving Wang and Chen's open problem",
+        "\\rk": "\\operatorname{rank}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "wang-chen-2025-schmidt-rank-two-partial-transpose-saturation",
+      "scope": "in_scope",
+      "statement": "Fix an independent pair $A_1,A_2$. Partial transpose preserves rank for every independent partner pair of any finite rectangular size if and only if, for each positive index, the first pencil has equally many right and left blocks of that index. It suffices to test a copy of the first pair as partner.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Saturation of the partial-transpose rank bound at Schmidt rank two: resolving Wang and Chen's open problem",
+      "toolchain": null,
+      "version": 1,
+      "work": "wang-chen-2025-schmidt-rank-two-partial-transpose-saturation"
+    }
+  ]
+}

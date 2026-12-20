@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 72765,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "a103bc3a3676d8d3a4721cfb77e39f1e4b8ef02fb95f5c2e8b58b92f698d63ee",
+      "sha256": "a103bc3a3676d8d3a4721cfb77e39f1e4b8ef02fb95f5c2e8b58b92f698d63ee"
+    },
+    "source": {
+      "bytes": 9773,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "8f627581e12e91f7257acce63b1153c2899fc7381e5b63edd812fb300c6c357e",
+      "sha256": "8f627581e12e91f7257acce63b1153c2899fc7381e5b63edd812fb300c6c357e"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Wang and Chen's open problem (§ VI, p. 20 of arXiv:2508.18644v1) by computing the rank defect on pairs of Kronecker blocks for rectangular complex matrices of Schmidt rank two. Partial transpose doubles the rank exactly when both coefficient pairs have vertical concatenation rank twice their horizontal rank, or both have the reverse ratio. A signed count of singular blocks characterizes rank preservation, both for a given partner and for all partners.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "28852ad1cf0b664b4e580578b8ab27b13751276c",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/28852ad1cf0b664b4e580578b8ab27b13751276c/D5/S3/Quantum/Entanglement/PartialTransposeSaturation/Classification.lean#L669"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 72765,
+      "sha256": "a103bc3a3676d8d3a4721cfb77e39f1e4b8ef02fb95f5c2e8b58b92f698d63ee",
+      "url": "/api/v1/collected-papers/wang-chen-2025-schmidt-rank-two-partial-transpose-saturation/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T13:34:49.376070051Z",
+    "record": "wang-chen-2025-schmidt-rank-two-partial-transpose-saturation",
+    "repository_name": "10.5281-zenodo.25452731-saturation-of-the-partial-transpose-rank-bound-at-schmidt-rank-two",
+    "source": {
+      "bytes": 9773,
+      "sha256": "8f627581e12e91f7257acce63b1153c2899fc7381e5b63edd812fb300c6c357e",
+      "url": "/api/v1/collected-papers/wang-chen-2025-schmidt-rank-two-partial-transpose-saturation/files/source?version=1"
+    },
+    "title": "Saturation of the partial-transpose rank bound at Schmidt rank two: resolving Wang and Chen's open problem",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T13:34:49.376070051Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "wang-chen-2025-schmidt-rank-two-partial-transpose-saturation"
+  }
+}

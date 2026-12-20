@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Saturation of the partial-transpose rank bound at Schmidt rank two: resolving Wang and Chen's open problem"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-20"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/wang-chen-2025-schmidt-rank-two-partial-transpose-saturation?version=1"
+license: "CC-BY-4.0"

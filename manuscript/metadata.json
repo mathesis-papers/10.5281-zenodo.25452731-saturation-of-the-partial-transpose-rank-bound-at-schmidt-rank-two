@@ -1,0 +1,23 @@
+{
+  "id": "wang-chen-2025-schmidt-rank-two-partial-transpose-saturation",
+  "revision": 1,
+  "problem_ids": [
+    "wang-chen-2025-schmidt-rank-two-partial-transpose-saturation"
+  ],
+  "topic": "The equality condition for the partial-transpose rank bound at Schmidt rank two",
+  "title": "Saturation of the partial-transpose rank bound at Schmidt rank two: resolving Wang and Chen's open problem",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We answer Wang and Chen's open problem (§ VI, p. 20 of arXiv:2508.18644v1) by computing the rank defect on pairs of Kronecker blocks for rectangular complex matrices of Schmidt rank two. Partial transpose doubles the rank exactly when both coefficient pairs have vertical concatenation rank twice their horizontal rank, or both have the reverse ratio. A signed count of singular blocks characterizes rank preservation, both for a given partner and for all partners.",
+  "summary": "Classification.result proves the rank-doubling criterion. The written proofs give the signed rank change and show that a pencil preserves rank against every partner exactly when left and right singular blocks match at each positive index.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/28852ad1cf0b664b4e580578b8ab27b13751276c/D5/S3/Quantum/Entanglement/PartialTransposeSaturation/Classification.lean#L669"
+}
