@@ -5,13 +5,15 @@
 We answer Wang and Chen's open problem (§ VI, p. 20 of arXiv:2508.18644v1) by computing the rank defect on pairs of Kronecker blocks for rectangular complex matrices of Schmidt rank two. Partial transpose doubles the rank exactly when both coefficient pairs have vertical concatenation rank twice their horizontal rank, or both have the reverse ratio. A signed count of singular blocks characterizes rank preservation, both for a given partner and for all partners.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25452732](https://doi.org/10.5281/zenodo.25452732)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25452731](https://doi.org/10.5281/zenodo.25452731)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [wang-chen-2025-schmidt-rank-two-partial-transpose-saturation](https://mathesis-omega-research.apps.chrono-ai.fun/papers/wang-chen-2025-schmidt-rank-two-partial-transpose-saturation?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Saturation of the partial-transpose rank bound at Schmidt rank two: resolving Wang and Chen's open problem. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/wang-chen-2025-schmidt-rank-two-partial-transpose-saturation?version=1
+Haobo Ma, Wenlin Zhang (2026). Saturation of the partial-transpose rank bound at Schmidt rank two: resolving Wang and Chen's open problem. Mathesis, version 1. https://doi.org/10.5281/zenodo.25452732
 
 ## Statement progress
 
